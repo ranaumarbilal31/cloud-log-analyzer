@@ -1,5 +1,5 @@
 #  Secure Cloud Log Analyzer
-### CS-508 Cloud Computing — Course Project : Result= Got 49/60 (A Grade)
+### CS-508 Cloud Computing — Course Project :- Result= Got 49/60 (A Grade)
 
 A production-grade web application that processes raw Apache/Nginx access logs using a **pure-Python MapReduce pipeline** with parallelism, stores results in **Neon DB (PostgreSQL)**, and enforces **IAM-based access control**.
 
